@@ -1,0 +1,7 @@
+sentence-transformers
+chromadb
+pymupdf
+python-docx
+python-pptx
+torch
+numpy
